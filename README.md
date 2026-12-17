@@ -63,22 +63,6 @@ Website hiển thị đúng từ **320px đến 1920px**, đã kiểm tra trên 
 └── video/                     # Video bài 6 và bài 9
 ```
 
-## Chạy thử ở máy
-
-Website tĩnh nên chỉ cần một máy chủ tĩnh bất kỳ:
-
-```bash
-# Python
-python3 -m http.server 8000
-
-# hoặc Node
-npx serve .
-```
-
-Rồi mở `http://localhost:8000`.
-
-> Mở thẳng file `index.html` bằng trình duyệt cũng xem được, nhưng một vài đường dẫn sẽ hoạt động không đúng. Nên chạy qua máy chủ tĩnh.
-
 ## Deploy lên Vercel
 
 1. Vào [vercel.com/new](https://vercel.com/new) và chọn repo này.
