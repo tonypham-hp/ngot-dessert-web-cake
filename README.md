@@ -1,6 +1,8 @@
 # Ngọt dessert By Diệp — Website chiến dịch *Be Your Own Sweet*
 
 Website truyền thông cho chiến dịch tái định vị thương hiệu **Be Your Own Sweet** của Ngọt dessert By Diệp — thương hiệu bánh ngọt thủ công với 6 cơ sở tại Hà Nội.
+# Dev: tonypham_hp
+# Des: minhthunguyen
 
 > **Ngọt ngào theo cách của riêng bạn.**
 
@@ -65,12 +67,6 @@ Website hiển thị đúng từ **320px đến 1920px**, đã kiểm tra trên 
 
 ## Deploy lên Vercel
 
-1. Vào [vercel.com/new](https://vercel.com/new) và chọn repo này.
-2. Framework Preset chọn **Other**, để trống Build Command và Output Directory.
-3. Bấm **Deploy**.
-4. Deploy xong, vào tab **Analytics** của dự án và bấm **Enable** — mã đo đã nằm sẵn trong trang.
-
-File `vercel.json` đã cấu hình sẵn bỏ đuôi `.html` trên đường dẫn và đặt cache dài cho ảnh, phông, video.
 
 ## Bản quyền nội dung
 
