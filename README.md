@@ -62,7 +62,7 @@ Website hiển thị đúng từ **320px đến 1920px**, đã kiểm tra trên 
 │   └── sprite.js              # Bộ biểu tượng SVG
 ├── fonts/                     # Phông woff2 tự lưu trữ
 ├── img/                       # Ảnh sản phẩm, ảnh bài viết, logo
-└── video/                     # Video bài 6 và bài 9 và bài 7 và bài 3
+└── video/                     # Video bài 6 và bài 9 (bài 7 và bài 3 chưa up lên git)
 ```
 
 ## Deploy lên Vercel
