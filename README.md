@@ -66,6 +66,7 @@ Website hiển thị đúng từ **320px đến 1920px**, đã kiểm tra trên 
 ```
 
 ## Deploy lên Vercel
+Đã update bản đo lưu lượng Vecel Analytics
 
 
 ## Bản quyền nội dung
