@@ -71,7 +71,9 @@ Website hiển thị đúng từ **320px đến 1920px**, đã kiểm tra trên 
 
 ## Bản quyền nội dung
 
-Toàn bộ hình ảnh sản phẩm, video, logo và nội dung bài viết thuộc về **Ngọt dessert By Diệp**. Mã nguồn giao diện được viết riêng cho chiến dịch này.
+- Toàn bộ hình ảnh sản phẩm, video, logo và nội dung bài viết thuộc về **@minhthunguyen**
+- Mã nguồn giao diện được viết riêng cho chiến dịch này.
+- **Link Drive ảnh**: [Ngọt](https://drive.google.com/drive/folders/1XSszVvwjAja3gKCOjz9S4BgTdSdykiuB)
 
 ## Liên hệ thương hiệu
 
